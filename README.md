@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Backend Java/Kotlin`**
 
-Sou desenvolvedor backend com mais de 5 anos de experiência em projetos de grande escala, especialmente no setor financeiro, atuando com tecnologias como Java, Kotlin, Spring Boot e AWS. Tenho paixão por construir soluções robustas e escaláveis, com foco em Clean Code, Arquitetura Hexagonal e boas práticas. Atualmente, atuo em projetos críticos no Banco Itaú, lidando com microsserviços, Kafka, Kubernetes e observabilidade.
+Sou desenvolvedor backend com mais de 5 anos de experiência em projetos de grande escala, especialmente no setor financeiro, atuando com tecnologias como Java, Kotlin, Spring Boot e AWS. Tenho paixão por construir soluções robustas e escaláveis, com foco em Clean Code, Arquitetura Hexagonal e boas práticas. Atualmente, trabalho em projetos críticos no Banco Itaú, lidando com microsserviços, Kafka, Kubernetes, observabilidade e AWS para infraestrutura em nuvem.
 
 ---
 
